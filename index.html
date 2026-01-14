@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV – Mahasiswa Manajemen Informasi Kesehatan</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="wrap">
+      <article class="card">
+        <!-- Foto -->
+        <aside class="left">
+          <div class="avatar">
+            <img src="img/reva.jpg" alt="Foto Profil" />
+          </div>
+
+          <div class="identity">
+            <div class="name">Reva havizah</div>
+            <div class="role">Mahasiswa Manajemen Informasi Kesehatan</div>
+          </div>
+
+          <div class="btn-group">
+            <button class="btn primary" id="btn-download">Download CV</button>
+            <button class="btn" id="btn-portfolio">Portofolio</button>
+            <button class="btn ghost" id="btn-contact">Kontak</button>
+          </div>
+        </aside>
+
+        <!-- Isi CV -->
+        <section class="right">
+          <div class="headline">
+            <h1>Ringkasan Profesional</h1>
+            <div class="contact">Aceh · revahavizah69@gmail.com · 085261670356</div>
+          </div>
+
+          <div class="section">
+            <h3>Profil Singkat</h3>
+            <p class="meta">
+              Mahasiswa Program Studi Manajemen Informasi Kesehatan dengan minat menggabungkan ilmu kesehatan
+              dengan teknologi informasi untuk mengelola data pasien secara sistematis, mulai pencatatan, analisis, 
+              hingga pemanfaatan untuk pengambilan keputusan dan meningkatkan mutu pelayanan kesehatan, dengan 
+              fokus pada rekam medis elektronik, koding klinis, serta data kesehatan untuk berbagai peluang karir di RS, 
+              puskesmas, BPJS, hingga perusahaan IT kesehatan pada pengelolaan data kesehatan, perekaman medis, klasifikasi
+              
+        
+            </p>
+          </div>
+
+          <div class="section">
+            <h3>Keahlian Utama</h3>
+            <div class="skills">
+              <span class="skill">pengkodean icd 10</span>
+              <span class="skill">analisis data</span>
+              <span class="skill">manajemen arsip dan informasi</span>
+              <span class="skill">Sistem Informasi Rumah Sakit (SIMRS)</span>
+              <span class="skill">Microsoft Excel</span>
+              <span class="skill">prndaftaran pasien</span>
+              <span class="skill"></span>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>Pengalaman / Praktik</h3>
+            <div class="timeline">
+              <div class="item">
+                <div class="year">2024</div>
+                <div class="desc">
+                  <strong>Praktik Rekam Medis</strong> · Instalasi Rekam Medis RS Membantu pendaftaran pasien rawat inap rawat jalan, assembling, analisis kuantitatif &
+                  koding ICD-10, membilah berkas rekam medis aktif dan in aktif, pemusnahan.
+                </div>
+              </div>
+              <div class="item">
+                <div class="year"></div>
+                <div class="desc">
+                  <strong></strong> 
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>Pendidikan</h3>
+            <div class="timeline">
+              <div class="item">
+                <div class="year">2025 – Sekarang</div>
+                <div class="desc"><strong>D3 / S1 Manajemen Informasi Kesehatan</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <footer>Institut Kesehatan Deli Husada @2025</footer>
+        </section>
+      </article>
+    </main>
+
+    <script>
+      document.getElementById("btn-download").onclick = () => window.print();
+      document.getElementById("btn-portfolio").onclick = () => window.open("#", "_blank");
+      document.getElementById("btn-contact").onclick = () => (window.location.href = "mailto:email@example.com");
+    </script>
+  </body>
+</html>
